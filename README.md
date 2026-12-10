@@ -1,19 +1,19 @@
-<div align="center">
+# Foxed's Open Source Roblox Games
 
-  <a href="https://guns.lol/foxed">
-    <img src="https://i.pinimg.com/736x/f9/c2/bb/f9c2bbefbdbd3bdb309cd0756a9ddbd4.jpg" width="420" alt="Foxed">
-  </a>
+[![Foxed](https://i.pinimg.com/736x/f9/c2/bb/f9c2bbefbdbd3bdb309cd0756a9ddbd4.jpg)](https://guns.lol/foxed)
 
-  <h1>FOXED</h1>
+A collection of open source Roblox games created and shared by **Foxed**.
 
-  <p>Open-source Roblox games.</p>
+## Open Source Games
 
-</div>
+| Game | Description | Source |
+|:--|:--|:--|
+| **Basketball Zero** | A basketball game featuring styles and zones, based on Kuroko's Basketball. | [View Source](https://github.com/dandzoboss/Open-Source-Games/tree/main/Basketball%20Zero) |
 
 ---
 
-### 01. Basketball Zero
+Each project is shared with its full source code.
 
-A basketball game inspired by Kuroko's Basketball, featuring styles and zones.
-
-[Explore source code ↗](https://github.com/dandzoboss/Open-Source-Games/tree/main/Basketball%20Zero)
+<p align="center">
+  <sub>Created by <a href="https://guns.lol/foxed">Foxed</a></sub>
+</p>
